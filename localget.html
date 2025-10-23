@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text" class="input"placeholder="enter the user">
+    <button id="save" class="save" onclick="save()">save</button>
+
+</body>
+<script>
+let inputelement=document.getElementsByClassName('input')[0];
+let button=document.getElementsByClassName('save')[0];
+let buttons=document.getElementsByTagName("button")[0];
+buttons.style.backgroundColor="green";
+function save(){
+    
+    console.log("inputelement",inputelement.value);
+    localStorage.setItem("abc",inputelement.value);
+savename=localStorage.getItem("abc");
+console.log("saved",savename);
+}
+
+</script>
+</html>

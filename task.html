@@ -1,0 +1,60 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>htmml feartures showcase</h1>
+    <section id="map.">
+        <h2> Geolocation</h2>
+        <p id="geoResult">click below to get your location:</p>
+        <button onclick="getLocation()"Get Location></button>
+    </section>
+
+    <!-- canvas -->
+     <section id="canvasContainer">
+        <h2 >canvas Drawing</h2>
+        <canvas id="mycanvas" width="300" height="150"></canvas>
+        <!-- <div id="normal"></div> -->
+     </section>
+     <!-- DRAg & DRop -->
+      <setion>
+        <h2> Drag &Drop ApI</h2>
+        <div id="drag" draggable="true">DragME</div>
+        <div id="drop">Drop HEre</div>
+      </setion>
+      <script>
+        /* GEOLOCATION*/
+        function getLoation(){
+            const output=document.getElementById("geoResult");
+            if (navigator.geolocation){
+                navigator.geolocation.getCurrentPosition(
+                    (pos)=>{
+                        output.innerHTML=`Latitude:${pos.oords.latitude.toFixed(4)}<br>Longitude: ${pos.coords.longitude.toFixed(4)}`;
+                    },
+                    () =>{
+                        output.innerText="unable to retrieve loation .";
+                    }
+                );
+                    }else{
+                        output.innerText="GEolocation not supporetredin this bropwwers";
+
+                    }
+                    }
+                    /*canvas*/
+                    const canva=document.getElementById("myCanvas");
+                    const ctx=canvas.getContext("2d");
+                    ctx.fillstyle="lightblue";
+                    ctx.fillRect(10,10,120,80);
+                    ctx.strokeStyle="darkblue";
+                    ctx.linewidth=3;
+                    ctx.strokeReact(10,10,120,80);
+                    ctx.fillStyle=""
+                )
+            }
+        }
+      </script>
+</body>
+</html> -->

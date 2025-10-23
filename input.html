@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Form Validation Example</title>
+</head>
+<body>
+
+  <h2>Form Validation Example</h2>
+
+  <form onsubmit="return validateForm()">
+    <label>Username:</label>
+    <input type="text" id="username" placeholder="Enter username"><br>
+
+    <label>Email:</label>
+    <input type="text" id="email" placeholder="Enter email"><br>
+
+    <label>Password:</label>
+    <input type="password" id="password" placeholder="Enter password"><br>
+
+    <p id="error-message"></p>
+    
+    <button type="submit">Submit</button>
+  </form>
+
+  <script>
+    function validateForm() {
+      let username = document.getElementById("username").value.trim();
+      let email = document.getElementById("email").value.trim();
+      let password = document.getElementById("password").value.trim();
+      let errorMessage = document.getElementById("error-message");
+    // Clear previous messages
+      errorMessage.innerText = "";
+    // Check for empty fields
+      if (username === "" || email === "" || password === "") {
+        errorMessage.innerText = "All fields are required!";
+        return false; // prevent form submission
+      }// Check for valid email format
+      let emailPattern = /^pavan[^ ]+@[^ ]+\.[a-z]{2,3}$/;
+      if (!email.match(emailPattern)) {
+        errorMessage.innerText = "Please enter a valid email!";
+        return false;
+      }
+      // Check password length
+      if (password.length < 6) {
+        errorMessage.innerText = "Password must be at least 6 characters!";
+        return false;
+      }
+
+      alert("Form submitted successfully!");
+      return true; // allow form submission
+    }
+  </script>
+
+</body>
+</html>
+
+<!-- let emailPattern = /^pavan[^ ]*@[^ ]+\.[a-z]{2,3}$/; -->

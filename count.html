@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    
+</head>
+<body><center>
+    <div>
+        <h1 id="head">COUNTER</h1>
+        <p id="num">0</p>
+        <div>
+           <button class="btn" onclick="ondecrement()">decrement</button>
+           <button class="btn" onclick="reset()">reset</button>
+           <button class="btn" onclick="onincrement()">increment</button>
+           
+        </div>
+    </div>
+    </center>
+</body>
+<style>
+    .btn{
+        height: 30px;
+        width:138px;
+    }
+</style>
+<script>
+let counterelement=document.getElementById("num");
+function  onincrement(){
+    let previous=counterelement.textContent;
+    let update=parseInt(previous)+1;
+    if (update>0){
+        counterelement.style.color="green";
+
+
+    }
+    else if(update<0){
+         counterelement.style.color="red";
+        
+    }
+    else{
+         counterelement.style.color="black";
+    }
+    counterelement.textContent=update;
+}
+function ondecrement(){
+    let previous=counterelement.textContent;
+    let update=parseInt(previous)-1;
+    if (update>0){
+        counterelement.style.color="green";
+    }
+    else if(update<0){
+        counterelement.style.color="red";
+    }
+    else{
+        counterelement.style.color="black";
+    }
+    counterelement.textContent=update
+}
+    function reset(){
+        counterelement.style.color="black";
+        counterelement.textContent=parseInt(0);
+    }
+
+</script>
+</html>

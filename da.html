@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- <h1>sai lalitha</h1>
+    <script>// ibm caste -->
+        <!-- // console.log("sai lalitha");
+        // console.log("sai lalitha");
+        // console.log("sai lalitha");
+        // console.log("sai lalitha");
+        // console.log("sai lalitha");
+        // name="sai"
+        // console.log(name)
+        // let _name="sai";
+        // let age=20;
+        // let email="beerakasailalitha2120@gmail.com";
+        // let phone=6281482422;
+        // console.log(_name);
+        // console.log(age);
+        // console.log(email);
+        // console.log(phone);
+        // alert("hi lalitha")
+        // confirm("lalitha");
+        // prompt("enter tge name")
+        // const num=20;
+        // let number=parseInt(prompt("enter"))
+        // if (num==number){
+        //     console.log("guess is corret")
+        // }
+        // else{
+        //     console.log("guess is wrong")
+        // }
+        // a=[1,2,3,4,5,6,7,8,9,10];
+        // for(i=0;i==10;i+=2) {
+        //     console.log(a[i])
+        // }
+     -->
+    <h2>Form Validation Example</h2>
+
+    <form onsubmit="return validateForm()">
+        <label>Username:</label>
+        <input type="text" id="username" placeholder="Enter username"><br>
+
+        <label>Email:</label>
+        <input type="text" id="email" placeholder="Enter email"><br>
+
+        <label>Password:</label>
+        <input type="password" id="password" placeholder="Enter password"><br>
+
+        <p id="error-message"></p>
+
+        <button type="submit">Submit</button>
+    </form>
+
+    <script>
+        function validateForm() {
+            let username = document.getElementById("username").value.trim();
+            let email = document.getElementById("email").value.trim();
+            let password = document.getElementById("password").value.trim();
+            let errorMessage = document.getElementById("error-message");
+
+            errorMessage.innerText = "";
+
+            if (username === "" || email === "" || password === "") {
+                errorMessage.innerText = "All fields are required!";
+                return false;
+            }
+
+            let emailPattern = /^22221a04[a-z0-9]+@bvcgroup\.in$/;
+            if (!email.match(emailPattern)) {
+                errorMessage.innerText = "Email must be valid and follow the specified format!";
+                return false;
+            }
+
+            const passwordPattern = /^(?=.[a-z])(?=.\d)(?=.[@$!%?&])[A-Z][A-Za-z\d@$!%*?&]{7,}$/;
+            if (!password.match(passwordPattern)) {
+                errorMessage.innerText = "Password must be at least 8 characters long, start with a capital letter, and include a lowercase letter, number, and special character!";
+                return false;
+            }
+
+            alert("Form submitted successfully!");
+            return true;
+        }
+    </script>
+
+
+
+</body>
+</html>

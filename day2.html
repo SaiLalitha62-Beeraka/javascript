@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<!-- <body>
+     <center>
+    <img src="lordshiva.jpg" class="img1" width="500"height="400">
+   <button type="button" onclick="document.getElementsByClassName('img1').src='profile.png'">4</button></center> -->
+<button id="btn">click</button>
+<h1>click eevent</h1>
+<div id="para">
+    <P>hfggfuhfuhwejfhuwhfuhifii2doio2ihi2bchehiriufiou3rio2hfjkbj2g3fhg3fhg3</P>
+</div>
+</body>
+<script>let btn1=document.getElementById('btn');
+    function btn_click(){
+        document.body.style.backgroundColor="blue";
+        document.body.style.color="white";
+        console.log("button submiter");
+    }
+    btn1.addEventListener("click",btn_click);
+    let para1=document.getElementById("para");
+        para1.addEventListener("mouseover",()=>{
+        para1.style.backgroundColor="green";
+        para1.style.fontSize="2em";
+    })
+    para1.addEventListener("mouseout",()=>{
+        para1.style.backgroundColor="white";
+        para1.style.fontSize="1em";
+        para1.style.color="red";
+    })
+</script>
+</html> 
